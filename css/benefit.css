@@ -1,0 +1,30 @@
+.benefit {
+  position: relative;
+  top: -120px;
+  z-index: -1;
+  color: #fff;
+  background: #251D1A;
+  padding-top: 350px;
+  padding-bottom: 125px;
+  padding-left: 0;
+  padding-right: 0;
+}
+.benefit__list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
+}
+.benefit__item {
+  text-align: center;
+  font-family: "Fira-light";
+}
+.benefit__title {
+  font-family: "Fira-bold";
+}
+.benefit__subtitle {
+  width: 200px;
+  color: #B7AAA2;
+  margin-top: 5px;
+}

@@ -1,0 +1,150 @@
+@media(max-width:1157px){
+    .mySwiper{
+        text-align: center;
+    }
+    .wrapper .our-price__tarif-list{
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+@media(max-width:1010px){
+    .wrapper{
+
+        .top{
+    
+            &__title {
+                font-size: rem(58) ;
+            }
+            &__subtitle{
+                padding: 48px;
+            }
+        }
+        
+    }
+}
+@media(max-width:900px){
+    iframe{
+        max-height: 670px;
+    }
+    .custom-button-next, .custom-button-prev{
+        display: none;
+    }
+    .header__links-item{
+        opacity: 0;
+        transition: 1s;
+    }
+    .phone__subtitle{
+        display: none;
+    }
+    .header__container{
+            display: flex;
+            align-items: start;
+            justify-content: space-between;
+    }
+    .top__block {
+        text-align: center;
+        flex-direction: column;
+    }
+    .swipper__inner-slide{
+                max-width: 290px;
+    }
+    .wrapper .our-price__tarif-list{
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .header__links-list{
+        flex-direction: column;
+        align-items: start !important;
+        font-size: rem(20);
+    }
+    .contact-text{
+        font-size: rem(20);
+    }
+    .contact-icon{
+        display: none;
+    }
+    .burger-line{
+        display: block !important;
+        position: relative;
+        z-index: 2;
+    }
+}
+@media(max-width:720px){
+    iframe{
+        max-height: 490px;
+    }
+    .benefit__list{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .about-us__images-list-wrapper{
+        display: flex;
+        gap: 20px;
+        flex-direction: column-reverse;
+        margin: 0 auto;
+        align-items: center;
+    }
+    .wrapper .our-price__tarif-list{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .input-block{
+        flex-direction: column;
+    }
+    .wrapper .map__contact {
+        position: relative;
+        margin: 0 auto 140px auto;
+    }
+    .wrapper .our-price__benefit::after {
+        display: none;
+    }
+}
+@media(max-width:600px){
+    .swipper__inner-slide{
+        margin: 0 auto;
+    }
+}
+@media(max-width:500px){
+    .wrapper .our-price__tarif-list{
+        grid-template-columns:1fr;
+        text-align: center;
+    }
+    .top__block>.top__title{
+        h1{
+            font-size: 25px;
+        }
+    }
+    .wrapper .top__block {
+        gap: 4px;
+        padding: 30px;
+    }
+
+    .about-us__buttons{
+        flex-direction: column;
+    }
+    .btn-orange{
+        text-align: center;
+    }
+    .custom-button-next,.custom-button-prev{
+        display: none;
+    }
+}
+@media (max-width:380px){
+    .wrapper .map__info-text {
+        font-size: 19px;
+    }
+    .top__block>.top__title{
+        h1{
+            font-size: 25px;
+        }
+    }
+    .top__sidetitle>.top__sidetitle-subtitle{
+        p{
+            font-size: 12px;
+        }
+    }
+    .top__sidetitle-buttons{
+        .btn-transparent{
+            font-size: 12px;
+        }
+    }
+}

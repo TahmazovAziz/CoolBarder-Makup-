@@ -1,0 +1,38 @@
+
+    .about-us{
+        .about-us__btn-trans{
+            border: 2px solid #EFE7E2;
+            text-align: center;
+        }
+        &__container{
+            padding: 10px;
+        }
+        &__images-list-wrapper{
+            margin: 10px;
+        }
+        &__images-list-wrapper{
+            display: flex;
+            gap: 20px;
+        }
+        &__small-images{
+            display: flex;
+            gap: 30px; 
+        }
+        &__buttons{
+            display: flex;
+            align-items: center;
+            margin: 80px auto;
+            gap: 30px;
+            max-width: 620px;
+            
+            .btn-transparent{
+                padding: 19px 1px 35px 60px;
+                margin-top: -21px;
+                padding: 9px;
+            }
+        }
+        .mt30{
+            margin-top: 30px;
+        }
+        
+    }

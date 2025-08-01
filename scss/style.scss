@@ -1,0 +1,192 @@
+@use './reset';
+@use './fonts';
+@use './swiper-bundle.min';
+@use './function';
+@use './header.scss';
+@use './about.scss';
+@use './testimonials.scss';
+@use './our-price.scss';
+body{
+    background: #3B322D;
+}
+.wrapper{
+    margin: 0 auto;
+    .container{
+        max-width: 1180px;
+        margin: 0 auto;
+    }
+    .section-title{
+        font-family: 'Fira-bold';
+        font-size: rem(48);
+        text-align: center;
+        color:#fff;
+    }
+    .section-subtitle{
+        font-family: 'Fira-light';
+        font-size: rem(15);
+        text-align: center;
+        color:#fff;
+        margin-top: 24px;
+        margin-bottom: 62px;
+    }
+    .btn-transparent{
+        max-width: 221px;
+        padding: 9.5px  25px; 
+        display: block;
+        width: 100%;
+    
+        color: #fff;
+    }
+    .btn-orange{
+        padding: 18px 51px;
+        background: #FF6E40;
+        margin-top: -20px;
+        font-family: 'Playfair-Display';
+        color: #fff;
+    }
+    
+    .custom-button-next{
+        transform: rotate(180deg);
+    }
+    .slider-button-list{
+        display: flex;
+        justify-content: space-between;
+        position: relative;
+        top: -250px;
+        max-width: 1250px;
+        margin: 0 auto;
+        position: relative;
+        z-index: 1;
+    }
+
+
+    .consultation-form{
+        position: relative;
+        top: -100px;
+        background: #FF6E40;
+        &__title{
+            font-family: 'Playfair-Display';
+            color: #000;
+        }
+        &__subtitle{
+            font-family: 'Fira-light';
+            color: #000;
+            margin-top: 8px;
+            margin-bottom: 35px;
+        }
+        .form{
+            font-family: 'Fira-light';
+            max-width: 815px;
+            margin: 0 auto;
+            padding: 10px;
+            .input-block{
+                display: flex;
+                gap: 10px;
+            }
+            .email{
+                margin-left: 11px;
+            }
+            .btn-black{
+                margin-left: 11px;
+            }
+            input{
+                color: #fff;
+                &::placeholder{
+                    color: #fff;
+                }
+                border: 2px solid black;
+                padding: 18px 51px 18px 20px;
+            }
+            .btn-black{
+                font-family: 'Playfair-Display';
+                color: #fff;
+                background: #000;
+                padding: 18px 51px 18px 51px;
+                
+            }
+            .checkbox{
+                font-size: rem(13);
+                margin-left: 10px;
+                padding: 20px;
+            }
+            #check{
+                display: none;
+            }
+            #check + label {
+                position: relative;
+                padding-left: 30px;
+                height: 1.5em;
+                display: flex;
+                align-items: center;
+                color: #ffffff;
+                cursor: pointer;
+                user-select: none;
+            }
+            #check + label:before {
+                content: '';
+                position: absolute;
+                left: 6px;
+                top: 3px;
+                width: 1em;
+                height: 1em;
+                border: 1px solid #ccc;
+            }
+            #check:checked + label::before {
+                border-color: #000000;
+                background-color: #000;
+                background-image: url('../img/check-icon.svg');
+                background-repeat: no-repeat;
+                background-size: contain;
+            }
+        }
+    }
+    .map{
+        position: relative;
+    }
+    .map__contact{
+        max-width: 480px;
+        width: 100%;
+        background-color:#251D1A;
+        padding: 65px 57px 80px 38px;
+        position: absolute;
+        top: 60px;
+
+    }
+    .map__title{    text-align:start;}
+    .map__info{
+        &-item{
+            display: flex;
+            align-items: center;
+            gap: 31px;
+            margin-top: 25px;
+        }
+        &-icon{
+            img{
+                max-width: 54px;
+                height: 54px;
+            }
+        }
+        &-text{
+            font-size: rem(21);
+            color: #fff;
+            font-family: 'Montserrat';
+        }
+    }
+    .copyright{
+        font-family: 'Montserrat';
+        text-align: center;
+        font-size: rem(12);
+        color: #fff;
+        margin-top: 57px;
+        margin-bottom: 56px;
+    }
+    .swiper-slide{
+        display: flex;
+        width: 100%;
+        height: 100%;
+    }
+}
+
+
+
+

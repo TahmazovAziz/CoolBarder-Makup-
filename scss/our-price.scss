@@ -1,0 +1,55 @@
+    .our-price{
+        background-color: #251D1A;
+        color: #fff;
+        font-family: 'Fira-light';
+        padding: 25px 0 124px 0px;
+        &__container{
+            padding: 10px;
+        }
+        &__tarif-list{
+            display: grid;
+            grid-template-columns: repeat(5,1fr);
+            justify-content: space-around;
+            gap: 20px;
+        }
+        &__tarif-item{
+            max-width: 210px;
+            margin: 0 auto;
+        }
+        &__tarif-title{
+            font-family: 'Fira-bold';
+            font-size: rem(14);
+        }
+        &__benefit-item{
+            display: flex;
+            justify-content: space-between;
+            margin: 10px 0 10px 0;
+        }
+        &__benefit-name{
+            font-size: rem(14);
+        }
+        &__benefit-price{
+            p{
+                color: #B7AAA2;
+            }
+            .bold-font{
+                font-family: 'Fira-bold';
+                font-size: rem(16);
+                color: #fff;
+            }
+        }
+        &__benefit{
+            position: relative;
+            &::after{
+                content: "";
+                display: block;
+                width: 1px;
+                height: 100%;
+                background: #ffffff;
+                position: absolute;
+                left: 105%;
+                top: 0;
+
+            }
+        }
+    }

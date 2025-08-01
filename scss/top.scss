@@ -1,0 +1,43 @@
+    .top{
+
+        &__blackout{
+            background: #0000009e;
+            width: 100%;
+
+        }
+        &__block{
+            display: flex;
+            gap: 20px;
+            padding: 60px;
+        }
+        &__title{
+            font-size: rem(70);
+            font-family: 'Playfair-Display';
+            color: #fff;
+        }
+        &__sidetitle{
+            padding: 60px;
+            &-subtitle{
+                margin-top: 29px;
+                font-family: 'Fira-light';
+                p{
+                    color: #fff;
+                    font-size: rem(18);
+                }
+            }
+            &-buttons{
+                max-width: 244px;
+                margin: 0 auto;
+                border: 2px solid #EFE7E2;
+                text-align: center;
+            }
+        }
+        &__button{
+            margin-top: 50%;
+            .btn-orange{
+                position: relative;
+                top: -60px;
+                left: 30px;
+            }
+        } 
+    }

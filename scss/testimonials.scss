@@ -1,0 +1,24 @@
+    .testimonials{
+        padding: 10px;
+        &__item-title{
+            font-family: 'Fira-bold';
+            font-size: rem(14);
+            color: #fff;
+            margin-top: 24px;
+            
+        }
+        &__item-subtitle{
+            font-family: 'Fira-light';
+            font-size: rem(14);
+            color: #fff;
+            padding: 24px 0 24px 0;
+            max-width: 303px;
+            
+        }
+        &__item-read-more{
+            a{
+                color: #FF6E40;
+            }
+        }
+        
+    }
